@@ -1,3 +1,5 @@
+Live Link: https://inventory-backend-sage-ten.vercel.app/
+
 # Simple Inventory Management System
 
 A backend-only Inventory Management System built using Node.js and Express with in-memory array storage.
